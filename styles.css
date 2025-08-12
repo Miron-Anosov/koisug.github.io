@@ -22,6 +22,11 @@
   --input-background: #f8faf8;
   --switch-background: #c8d4c8;
   --ring: #2d5a3d;
+  
+  /* Outline button visibility improvements */
+  --outline-border: rgba(45, 90, 61, 0.6);
+  --outline-background: rgba(255, 255, 255, 0.9);
+  --outline-background-hover: rgba(45, 90, 61, 0.15);
   --radius: 10px;
   
   /* Custom colors for forest theme */
@@ -69,6 +74,11 @@
   --input-background: rgba(232, 244, 232, 0.05);
   --switch-background: #2d4a35;
   --ring: #4a7c59;
+  
+  /* Outline button visibility improvements - dark mode */
+  --outline-border: rgba(74, 124, 89, 0.6);
+  --outline-background: rgba(26, 46, 26, 0.8);
+  --outline-background-hover: rgba(74, 124, 89, 0.2);
   
   /* Custom colors for forest theme - dark mode */
   --forest-green: #4a7c59;
@@ -233,15 +243,32 @@ p {
 }
 
 .btn-outline {
-  background-color: transparent;
-  border: 1px solid var(--border);
-  color: var(--foreground);
+  background-color: var(--outline-background);
+  border: 2px solid var(--outline-border);
+  color: var(--forest-green);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 8px rgba(45, 90, 61, 0.2);
+  font-weight: 500;
 }
 
 .btn-outline:hover {
-  background-color: var(--muted);
+  background-color: var(--outline-background-hover);
+  border-color: var(--forest-green);
+  color: var(--forest-green);
   transform: translateY(-2px);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 16px rgba(45, 90, 61, 0.3);
+}
+
+.dark .btn-outline {
+  background-color: var(--outline-background);
+  border-color: var(--outline-border);
+  color: var(--forest-green);
+}
+
+.dark .btn-outline:hover {
+  background-color: var(--outline-background-hover);
+  border-color: var(--forest-green);
+  color: var(--forest-green);
 }
 
 .btn-whatsapp {
@@ -945,7 +972,7 @@ p {
   justify-content: space-between;
   align-items: center;
   padding-top: 2rem;
-  border-top: 1px solid rgba(71, 53, 53, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .footer-bottom p {
@@ -1251,4 +1278,52 @@ p {
 .animate-on-scroll.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Special outline button styles for hero section */
+.btn-outline-hero {
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  color: white;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+}
+
+.btn-outline-hero:hover {
+  background-color: white;
+  border-color: white;
+  color: var(--forest-green);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Enhanced scroll to top button */
+.scroll-to-top {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  color: white;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.scroll-to-top:hover {
+  background-color: white;
+  border-color: white;
+  color: var(--forest-green);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.4);
+}
+
+.dark .scroll-to-top {
+  background-color: rgba(74, 124, 89, 0.3);
+  border-color: rgba(74, 124, 89, 0.8);
+  color: #e8f4e8;
+}
+
+.dark .scroll-to-top:hover {
+  background-color: #4a7c59;
+  border-color: #4a7c59;
+  color: white;
 }

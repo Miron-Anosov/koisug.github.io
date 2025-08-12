@@ -18,7 +18,7 @@
   --accent-foreground: #2d4a35;
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
-  --border: rgba(45, 74, 53, 0.1);
+  --border: rgba(45, 74, 53, 0.2);
   --input: transparent;
   --input-background: #f8faf8;
   --switch-background: #c8d4c8;
@@ -49,6 +49,10 @@
   --wood-dark: #6d4c0f;
   --natural-bg: #fefef9;
   --natural-card: #f8faf8;
+  
+  /* Improved outline button visibility */
+  --outline-border: rgba(45, 90, 61, 0.4);
+  --outline-background-hover: rgba(45, 90, 61, 0.1);
 }
 
 .dark {
@@ -98,6 +102,10 @@
   --wood-dark: #8b6914;
   --natural-bg: #1a2e1a;
   --natural-card: #1f3a1f;
+  
+  /* Improved outline button visibility - dark mode */
+  --outline-border: rgba(74, 124, 89, 0.6);
+  --outline-background-hover: rgba(74, 124, 89, 0.2);
 }
 
 @theme inline {
@@ -149,6 +157,10 @@
   --color-wood-dark: var(--wood-dark);
   --color-natural-bg: var(--natural-bg);
   --color-natural-card: var(--natural-card);
+  
+  /* Outline button colors */
+  --color-outline-border: var(--outline-border);
+  --color-outline-background-hover: var(--outline-background-hover);
 }
 
 @layer base {
@@ -234,6 +246,23 @@ html {
     radial-gradient(circle at 20% 80%, rgba(45, 90, 61, 0.1) 0%, transparent 50%),
     radial-gradient(circle at 80% 20%, rgba(74, 124, 89, 0.1) 0%, transparent 50%),
     radial-gradient(circle at 40% 40%, rgba(123, 160, 90, 0.05) 0%, transparent 50%);
+}
+
+/* Improved button outline styles */
+@layer components {
+  .btn-outline-improved {
+    @apply bg-transparent text-forest-green;
+    border: 2px solid var(--color-outline-border);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 2px 8px rgba(45, 90, 61, 0.15);
+  }
+  
+  .btn-outline-improved:hover {
+    background-color: var(--color-outline-background-hover);
+    border-color: var(--color-forest-green);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 90, 61, 0.25);
+  }
 }
 
 /* Smooth animations */
