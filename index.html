@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Койсуг - Продажа хвойного леса в Ростове и области</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">🏡</div>
+                    <span class="logo-text">Койсуг</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <button class="nav-link" data-scroll-to="about">О компании</button>
+                    <button class="nav-link" data-scroll-to="products">Ассортимент</button>
+                    <button class="nav-link" data-scroll-to="calculator">Калькулятор</button>
+                    <button class="nav-link" data-scroll-to="contacts">Контакты</button>
+                </nav>
+
+                <!-- Right Section -->
+                <div class="header-right">
+                    <!-- Theme Toggle -->
+                    <div class="theme-toggle">
+                        <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+                        </svg>
+                        <div class="theme-switch" id="themeSwitch">
+                            <div class="theme-switch-thumb"></div>
+                        </div>
+                        <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="phone-number">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <a href="tel:+79286000185">+7 (928) 600-01-85</a>
+                    </div>
+
+                    <!-- Callback Button -->
+                    <button class="btn btn-primary" id="callbackBtn">Обратный звонок</button>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="nav-mobile" id="mobileMenu">
+                <button class="nav-link" data-scroll-to="about">О компании</button>
+                <button class="nav-link" data-scroll-to="products">Ассортимент</button>
+                <button class="nav-link" data-scroll-to="calculator">Калькулятор</button>
+                <button class="nav-link" data-scroll-to="contacts">Контакты</button>
+                <div class="mobile-phone">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <a href="tel:+79286000185">+7 (928) 600-01-85</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Хвойный лес">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Продажа хвойного леса в Ростове и области</h1>
+            <p class="hero-subtitle">Свежая древесина, пиломатериалы, доставка под ключ</p>
+            <div class="hero-buttons">
+                <button class="btn btn-wood btn-large" id="heroCallbackBtn">Заказать звонок</button>
+                <button class="btn btn-outline btn-large" data-scroll-to="products">Посмотреть ассортимент</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">О компании Койсуг</h2>
+                    <p class="section-subtitle">
+                        Мы специализируемся на поставке качественного хвойного леса и пиломатериалов 
+                        в Ростове и Ростовской области. Работаем напрямую с лесозаготовительными 
+                        предприятиями, что позволяет предлагать лучшие цены при высоком качестве продукции.
+                    </p>
+                </div>
+
+                <div class="advantages-grid">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16,8 20,8 23,11 23,16 16,16"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-title">Быстрая доставка</h3>
+                        <p class="advantage-description">Доставляем по Ростову и области в течение 1-2 дней</p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-title">Качество</h3>
+                        <p class="advantage-description">Только свежесрубленная древесина высшего сорта</p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-title">Опыт</h3>
+                        <p class="advantage-description">Более 15 лет работы на рынке пиломатериалов</p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12,6 12,12 16,14"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-title">Гарантия</h3>
+                        <p class="advantage-description">Гарантируем качество всех поставляемых материалов</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Наш ассортимент</h2>
+                    <p class="section-subtitle">
+                        Предлагаем качественную хвойную древесину различных пород. 
+                        Все материалы проходят тщательный отбор и соответствуют ГОСТу.
+                    </p>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1574690671728-5f0c70d23e96?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Ель">
+                            <div class="product-price">12 500 ₽/м³</div>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-name">Ель</h3>
+                            <p class="product-description">
+                                Высококачественная еловая древесина. Идеально подходит для строительства и отделочных работ.
+                            </p>
+                            <div class="product-features">
+                                <h4>Характеристики:</h4>
+                                <ul>
+                                    <li>Влажность 18-22%</li>
+                                    <li>Первый сорт</li>
+                                    <li>Без сучков</li>
+                                    <li>Естественная сушка</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-forest btn-large product-order-btn" data-product="Ель">Оставить заявку</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1592342942751-5de04000eeea?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Сосна">
+                            <div class="product-price">14 800 ₽/м³</div>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-name">Сосна</h3>
+                            <p class="product-description">
+                                Прочная сосновая древесина с красивой текстурой. Отлично подходит для мебели и декора.
+                            </p>
+                            <div class="product-features">
+                                <h4>Характеристики:</h4>
+                                <ul>
+                                    <li>Влажность 18-22%</li>
+                                    <li>Первый сорт</li>
+                                    <li>Смолянистая</li>
+                                    <li>Камерная сушка</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-forest btn-large product-order-btn" data-product="Сосна">Оставить заявку</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-footer">
+                    <p>Нужен другой размер или порода? Свяжитесь с нами для индивидуального расчёта.</p>
+                    <button class="btn btn-outline" data-scroll-to="contacts">Связаться с нами</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calculator Section -->
+        <section id="calculator" class="calculator">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Калькулятор стоимости</h2>
+                    <p class="section-subtitle">
+                        Рассчитайте предварительную стоимость заказа и оставьте заявку. 
+                        Наш менеджер свяжется с вами для уточнения деталей.
+                    </p>
+                </div>
+
+                <div class="calculator-card">
+                    <div class="card-header">
+                        <h3 class="card-title">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                                <line x1="8" y1="6" x2="16" y2="6"></line>
+                                <line x1="8" y1="10" x2="16" y2="10"></line>
+                                <line x1="8" y1="14" x2="16" y2="14"></line>
+                                <line x1="8" y1="18" x2="13" y2="18"></line>
+                            </svg>
+                            Расчёт заявки
+                        </h3>
+                    </div>
+                    
+                    <form id="calculatorForm" class="calculator-form">
+                        <div class="form-group">
+                            <label for="productSelect">Выберите товар</label>
+                            <select id="productSelect" class="form-select">
+                                <option value="">Выберите породу древесины</option>
+                                <option value="spruce" data-price="12500">Ель - 12 500 ₽/м³</option>
+                                <option value="pine" data-price="14800">Сосна - 14 800 ₽/м³</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantityInput">Количество (м³)</label>
+                            <input type="number" id="quantityInput" class="form-input" placeholder="Введите количество" min="0.1" step="0.1">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phoneInput">Телефон для связи</label>
+                            <div class="input-with-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <input type="tel" id="phoneInput" class="form-input" placeholder="+7 (928) 600-01-85">
+                            </div>
+                        </div>
+
+                        <div id="calculatorResult" class="calculator-result" style="display: none;">
+                            <div class="result-content">
+                                <span>Предварительная стоимость:</span>
+                                <span id="totalPrice" class="total-price">0 ₽</span>
+                            </div>
+                            <p class="result-note">* Окончательная цена может измениться после уточнения деталей заказа</p>
+                        </div>
+
+                        <button type="submit" class="btn btn-wood btn-large btn-full" disabled>Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Контакты</h2>
+                    <p class="section-subtitle">
+                        Свяжитесь с нами удобным способом. Мы всегда готовы ответить 
+                        на ваши вопросы и помочь с выбором материалов.
+                    </p>
+                </div>
+
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-content">
+                                <h3>Адрес</h3>
+                                <p>Ростовская область, Азовский район, Обильсненское сельское поселение, посёлок Койсуг, ул. М.Горького, 673</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-content">
+                                <h3>Телефон</h3>
+                                <p>+7 (928) 600-01-85</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-content">
+                                <h3>Email</h3>
+                                <p>info@lesmaster.ru</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12,6 12,12 16,14"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-content">
+                                <h3>Режим работы</h3>
+                                <p>Пн-Пт: 8:00-18:00<br>Сб: 8:00-14:00<br>Перерыв: 13:00-14:00</p>
+                            </div>
+                        </div>
+
+                        <div class="social-card">
+                            <h3>Мы в мессенджерах</h3>
+                            <div class="social-buttons">
+                                <button class="btn btn-whatsapp" onclick="window.open('https://wa.me/79286000185', '_blank')">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                    </svg>
+                                    WhatsApp
+                                </button>
+                                <button class="btn btn-telegram" onclick="window.open('https://t.me/lesmaster', '_blank')">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                    </svg>
+                                    Telegram
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <h3>Как нас найти</h3>
+                        <div class="map-placeholder">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <p>Здесь будет интерактивная карта</p>
+                            <span>Московская область, г. Дмитров</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🏡</div>
+                        <span class="logo-text">Койсуг</span>
+                    </div>
+                    <p>Качественные хвойные пиломатериалы с доставкой по Ростову и области</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Навигация</h4>
+                    <button data-scroll-to="about">О компании</button>
+                    <button data-scroll-to="products">Ассортимент</button>
+                    <button data-scroll-to="calculator">Калькулятор</button>
+                    <button data-scroll-to="contacts">Контакты</button>
+                </div>
+
+                <div class="footer-contacts">
+                    <h4>Контакты</h4>
+                    <p>+7 (928) 600-01-85</p>
+                    <p>info@lesmaster.ru</p>
+                    <p>с. Койсуг, ул. М.Горького, 623</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Койсуг. Все права защищены.</p>
+                <button class="btn btn-outline btn-small scroll-to-top" id="scrollToTop">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="18,15 12,9 6,15"></polyline>
+                    </svg>
+                    Наверх
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Callback Modal -->
+    <div class="modal-overlay" id="callbackModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    Обратный звонок
+                </h3>
+                <button class="modal-close" id="modalClose">×</button>
+            </div>
+
+            <form id="callbackForm" class="modal-form">
+                <div class="form-group">
+                    <label for="callbackName">Ваше имя *</label>
+                    <input type="text" id="callbackName" class="form-input" placeholder="Введите ваше имя" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="callbackPhone">Телефон *</label>
+                    <input type="tel" id="callbackPhone" class="form-input" placeholder="+7 (928) 600-01-85" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="callbackMessage">Комментарий</label>
+                    <textarea id="callbackMessage" class="form-textarea" placeholder="Расскажите о ваших потребностях (необязательно)" rows="3"></textarea>
+                </div>
+
+                <div class="callback-note">
+                    <p>Наш менеджер свяжется с вами в течение 15 минут в рабочее время</p>
+                </div>
+
+                <div class="modal-buttons">
+                    <button type="button" class="btn btn-outline" id="callbackCancel">Отмена</button>
+                    <button type="submit" class="btn btn-wood">Заказать звонок</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
